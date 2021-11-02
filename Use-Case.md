@@ -1,5 +1,5 @@
 # Макет
-
+![image](https://github.com/moevm/nosql2h21-email/blob/main/use_case/Use_case.png)
 
 Сразу же при открытии в верхней части страницы появляется меню с кнопками: 
 - импорт базы данных
